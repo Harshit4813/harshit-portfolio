@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en" class="intro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harshit Kumar Singh | AI &amp; ML Engineer &amp; Full-Stack Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Harshit Kumar Singh — B.Tech CSE (AI & ML) at NIET Greater Noida. Vultr Cloud Hackathon Top 10 Finalist. Building deep learning, computer vision, predictive ML, and full-stack web apps."
+  />
+  <meta name="theme-color" content="#0a0506" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css?v=13" />
+</head>
+<body>
+  <!-- Inline SVG filter for liquid glass navbar refraction -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="lens0" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="2" seed="7" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Ambient multiplayer cursor crew & opening arrow-circle overlay -->
+  <canvas id="crew" aria-hidden="true"></canvas>
+
+  <!-- Opening / refresh arrow-circle intro screen -->
+  <div id="intro" aria-hidden="true"><b>HKS</b></div>
+
+  <!-- Dual neon red scroll progress bars -->
+  <div id="progress" aria-hidden="true"></div>
+  <div id="progress2" aria-hidden="true"></div>
+
+  <!-- Floating liquid-glass pill nav -->
+  <nav aria-label="Primary navigation">
+    <b aria-hidden="true">HKS</b>
+    <a href="#home" class="on">Home</a>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section id="home" class="hero">
+      <div class="floor" aria-hidden="true"></div>
+
+      <div class="title" aria-hidden="true">
+        <span class="in" style="--i:0">P</span><span class="in" style="--i:1">O</span><span class="in" style="--i:2">R</span><span class="in" style="--i:3">T</span><span class="in" style="--i:4">F</span><span class="in" style="--i:5">O</span><span class="in" style="--i:6">L</span><span class="in" style="--i:7">I</span><span class="in" style="--i:8">O</span>
+      </div>
+
+      <!-- Center portrait cutout (enhanced real portrait) -->
+      <div class="figure">
+        <img
+          id="hero-photo"
+          class="person"
+          src="assets/hero-portrait.png?v=12"
+          alt="Harshit Kumar Singh"
+          loading="eager"
+        />
+        <div class="figure-fallback" aria-hidden="true">
+          <svg viewBox="0 0 380 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="190" y="395" text-anchor="middle" fill="#fff6f2" font-family="Anton, sans-serif" font-size="44">HKS</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Left intro block -->
+      <div class="left">
+        <p class="hello">Hello, I'm</p>
+        <h1 class="w">HARSHIT<br />KUMAR<br />SINGH<span>.</span></h1>
+        <p class="role">AI &amp; ML ENGINEER</p>
+        <p class="pitch">
+          B.Tech CSE (AI &amp; ML) builder crafting deep learning vision pipelines, predictive ML models, and full-stack web apps that actually ship.
+        </p>
+        <div class="cta-row">
+          <a class="btn solid" href="#work">View my work</a>
+          <a class="btn line" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <!-- Right info & stats grid -->
+      <div class="right">
+        <article class="card glass wide" data-build="Card">
+          <p class="kicker">What I do <span>Greater Noida, IN</span></p>
+          <h2>AI/ML &amp; full-stack apps built to ship.</h2>
+          <p>From ResNeXt + LSTM deepfake detection to scikit-learn healthcare diagnostics and React/Django web interfaces.</p>
+        </article>
+        <article class="card glass stat drop" data-delay="1">
+          <b data-count="94" data-suffix="%">94%</b>
+          <span>DeepFake precision</span>
+        </article>
+        <article class="card glass stat drop" data-delay="2">
+          <b data-count="50" data-suffix="K+">50K+</b>
+          <span>Rows trained</span>
+        </article>
+        <article class="card glass stat drop" data-delay="3">
+          <b>Top 10</b>
+          <span>of 500+ teams</span>
+        </article>
+      </div>
+
+      <!-- Bottom infinite marquee -->
+      <div class="marquee" aria-label="Technical stack marquee">
+        <div class="track">
+          <span>PYTHON</span><i>✦</i>
+          <span>TENSORFLOW</span><i>✦</i>
+          <span>RESNEXT + LSTM</span><i>✦</i>
+          <span>OPENCV</span><i>✦</i>
+          <span>SCIKIT-LEARN</span><i>✦</i>
+          <span>DJANGO</span><i>✦</i>
+          <span>FASTAPI</span><i>✦</i>
+          <span>REACT.JS</span><i>✦</i>
+          <span>NEXT.JS</span><i>✦</i>
+          <span>TYPESCRIPT</span><i>✦</i>
+          <span>JAVA</span><i>✦</i>
+          <span>MYSQL</span><i>✦</i>
+          <span>MONGODB</span><i>✦</i>
+          <!-- duplicate for seamless loop -->
+          <span>PYTHON</span><i>✦</i>
+          <span>TENSORFLOW</span><i>✦</i>
+          <span>RESNEXT + LSTM</span><i>✦</i>
+          <span>OPENCV</span><i>✦</i>
+          <span>SCIKIT-LEARN</span><i>✦</i>
+          <span>DJANGO</span><i>✦</i>
+          <span>FASTAPI</span><i>✦</i>
+          <span>REACT.JS</span><i>✦</i>
+          <span>NEXT.JS</span><i>✦</i>
+          <span>TYPESCRIPT</span><i>✦</i>
+          <span>JAVA</span><i>✦</i>
+          <span>MYSQL</span><i>✦</i>
+          <span>MONGODB</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 01 / ABOUT ==================== -->
+    <section id="about" class="pad two alt-a">
+      <div class="about-left">
+        <p class="tag">01 / About</p>
+        <dl class="facts" data-build="Details">
+          <div>
+            <dt>Studying</dt>
+            <dd>B.Tech CSE (AI &amp; ML), NIET '26</dd>
+          </div>
+          <div>
+            <dt>CGPA</dt>
+            <dd>8.10 / 10.0</dd>
+          </div>
+          <div>
+            <dt>Based in</dt>
+            <dd>Greater Noida, UP, India</dd>
+          </div>
+          <div>
+            <dt>Speaks</dt>
+            <dd>Hindi, English</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Deep Learning, CV &amp; Full-Stack</dd>
+          </div>
+        </dl>
+
+        <figure class="desk card glass" data-build="Photo">
+          <img src="assets/about-desk.jpg" alt="Harshit working on AI and ML projects" loading="lazy" />
+          <div class="desk-fallback" aria-hidden="true"></div>
+          <canvas id="live" aria-hidden="true"></canvas>
+          <figcaption class="desk-cap">Live workspace · drop <code>assets/about-desk.jpg</code></figcaption>
+        </figure>
+      </div>
+
+      <div class="about-right">
+        <p id="story" class="story">
+          I’m passionate about <em>Artificial Intelligence</em>, <em>Machine Learning</em>, and <em>Deep Learning</em>. I enjoy working with Python and Java, exploring data, and building intelligent models and reliable software that solve <em>real-world problems</em>. As an avid learner in IT, I’m continuously exploring new technologies to turn innovative ideas into meaningful solutions. My goal is to deliver real value through reliable, high-quality work and build strong, long-term professional relationships.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 02 / SELECTED WORK ==================== -->
+    <section id="work" class="pad work-sec">
+      <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+      <header class="head" data-build="Heading">
+        <div>
+          <p class="tag">02 / Selected work</p>
+          <h2 class="huge">THINGS I'VE <em>BUILT.</em></h2>
+        </div>
+        <p class="sub">
+          Flagship AI/ML &amp; full-stack projects backed by real benchmark datasets. Click or swipe any project on the orbit, inspect the repos, or try the interactive simulations below.
+        </p>
+      </header>
+
+      <!-- Continuous circular 3D orbital project ring (custom artwork inside circular orbit only) -->
+      <div class="ring" id="ring" role="group" aria-label="Featured projects in a circle" data-build="Projects">
+        <canvas id="orbit" aria-hidden="true"></canvas>
+
+        <article class="card glass pc">
+          <div class="pc-media">
+            <img src="assets/projects/deepfake.jpg" alt="DeepFake Detection System wireframe illustration" loading="lazy" />
+          </div>
+          <i>01 / Computer Vision</i>
+          <h3>DeepFake Detection System</h3>
+          <p>ResNeXt + LSTM pipeline detecting forged video with 94% precision.</p>
+          <div class="pc-foot"><span>Top 10 / 500+</span><span>Open ↗</span></div>
+        </article>
+
+        <article class="card glass pc">
+          <div class="pc-media">
+            <img src="assets/projects/disease.jpg" alt="Disease Prediction Engine neural medical illustration" loading="lazy" />
+          </div>
+          <i>02 / Predictive ML</i>
+          <h3>Disease Prediction Engine</h3>
+          <p>Ensemble symptom classifier hitting 92% accuracy on 50K+ Kaggle rows.</p>
+          <div class="pc-foot"><span>92% Acc</span><span>Open ↗</span></div>
+        </article>
+
+        <article class="card glass pc">
+          <div class="pc-media">
+            <img src="assets/projects/transcriber.jpg" alt="Transcriber App audio waveform illustration" loading="lazy" />
+          </div>
+          <i>03 / Audio &amp; Utility</i>
+          <h3>Transcriber App</h3>
+          <p>Fast, clean transcription workflow turning speech into structured text.</p>
+          <div class="pc-foot"><span>GitHub Repo</span><span>Open ↗</span></div>
+        </article>
+
+        <article class="card glass pc">
+          <div class="pc-media">
+            <img src="assets/projects/vultr.jpg" alt="Vultr Cloud Hackathon finalist podium illustration" loading="lazy" />
+            <div class="pc-badge"><b>Top 10</b><span>of 500+ Teams</span></div>
+          </div>
+          <i>04 / Hackathon Sprint</i>
+          <h3>Vultr Cloud Deployment</h3>
+          <p>Real-time Django inference interface shipped end-to-end in 48 hours.</p>
+          <div class="pc-foot"><span>Top 10 / 500+</span><span>Open ↗</span></div>
+        </article>
+      </div>
+      <div class="orbit-controls">
+        <button type="button" class="btn line sm" id="orb-prev" aria-label="Previous project">← Prev</button>
+        <p class="note turn" id="orb-caption">DeepFake Detection System — ResNeXt + LSTM (94% precision)</p>
+        <button type="button" class="btn line sm" id="orb-next" aria-label="Next project">Next →</button>
+      </div>
+
+      <!-- Flying project tiles grid -->
+      <div class="tiles">
+        <article class="tile" data-tile="0">
+          <div class="stage">
+            <b>94%</b>
+            <span>Video precision</span>
+          </div>
+          <h3>DeepFake Detection System</h3>
+          <p>ResNeXt spatial feature extraction + LSTM temporal modeling on 10,000+ videos across 3 benchmark datasets. +18% accuracy, -12% false positives, Django real-time API.</p>
+          <div class="tags">
+            <span>Python</span><span>ResNeXt</span><span>LSTM</span><span>OpenCV</span><span>TensorFlow</span><span>Django</span>
+          </div>
+          <div class="row">
+            <a class="btn line sm" href="https://github.com/Harshit4813/DeepFake-Detection-System" target="_blank" rel="noreferrer">Code</a>
+            <button type="button" class="btn solid sm demo-toggle" data-demo="demo-deepfake">Try the demo</button>
+          </div>
+        </article>
+
+        <article class="tile" data-tile="1">
+          <div class="stage">
+            <b>92%</b>
+            <span>Kaggle 50K+</span>
+          </div>
+          <h3>Disease Prediction ML</h3>
+          <p>Multi-model symptom diagnostic system using Naïve Bayes, Random Forest &amp; Decision Tree. Feature engineering boosted F1-score by 15% and reduced bias errors by 20%.</p>
+          <div class="tags">
+            <span>Python</span><span>scikit-learn</span><span>NumPy</span><span>Random Forest</span><span>Naïve Bayes</span>
+          </div>
+          <div class="row">
+            <a class="btn line sm" href="https://github.com/Harshit4813/Disease-Prediction-using-Symptoms" target="_blank" rel="noreferrer">Code</a>
+            <button type="button" class="btn solid sm demo-toggle" data-demo="demo-disease">Try the demo</button>
+          </div>
+        </article>
+
+        <article class="tile" data-tile="2">
+          <div class="stage">
+            <b>Live</b>
+            <span>Speech → Text</span>
+          </div>
+          <h3>Transcriber App</h3>
+          <p>Lightweight transcription utility focused on clean UX and quick speech-to-text conversion for notes, lectures, and media workflows.</p>
+          <div class="tags">
+            <span>Python</span><span>Web UI</span><span>GitHub</span>
+          </div>
+          <div class="row">
+            <a class="btn line sm" href="https://github.com/Harshit4813/Transcriber-App" target="_blank" rel="noreferrer">Code</a>
+          </div>
+        </article>
+
+        <article class="tile" data-tile="3">
+          <div class="stage">
+            <b>Top 10</b>
+            <span>of 500+ teams</span>
+          </div>
+          <h3>Vultr Cloud Finalist</h3>
+          <p>Ranked Top 10 nationally at Vultr Cloud Hackathon by deploying the full-stack DeepFake Detection pipeline on cloud infrastructure within a 48-hour deadline.</p>
+          <div class="tags">
+            <span>Vultr Cloud</span><span>Django</span><span>HTML/CSS</span><span>JavaScript</span>
+          </div>
+          <div class="row">
+            <a class="btn line sm" href="https://github.com/Harshit4813/DeepFake-Detection-System" target="_blank" rel="noreferrer">Details</a>
+            <button type="button" class="btn solid sm demo-toggle" data-demo="demo-deepfake">Inspect pipeline</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- ==================== INTERACTIVE LIVE DEMOS ==================== -->
+      <div id="demo-deepfake" class="demo card glass" hidden>
+        <div class="demo-head">
+          <div>
+            <p class="tag">Interactive Lab · Simulated</p>
+            <h3>DeepFake Detection Pipeline (ResNeXt + LSTM)</h3>
+          </div>
+          <button type="button" class="btn line sm demo-close" data-close="demo-deepfake">Close</button>
+        </div>
+
+        <div class="df-layout">
+          <div class="df-view">
+            <canvas id="df-canvas" width="520" height="270" aria-label="Simulated frame-by-frame deepfake detection analyzer"></canvas>
+            <div class="df-btns">
+              <button type="button" class="chip on" data-clip="authentic">Authentic Clip</button>
+              <button type="button" class="chip" data-clip="faceswap">Face Swap</button>
+              <button type="button" class="chip" data-clip="lipsync">Lip-Sync Forgery</button>
+              <button type="button" class="chip" data-clip="splice">Frame Splice</button>
+            </div>
+          </div>
+
+          <div class="df-side">
+            <div class="df-verdict" id="df-verdict">
+              <span class="badge real">AUTHENTIC</span>
+              <strong id="df-score">14% fake prob.</strong>
+            </div>
+            <p id="df-desc" class="df-desc">
+              Consistent facial geometry across consecutive LSTM temporal frames; low artifact variance.
+            </p>
+            <label class="slider-row" for="df-thresh">
+              <span>Detection threshold <b id="df-thresh-val">0.55</b></span>
+              <input id="df-thresh" type="range" min="0.10" max="0.95" step="0.01" value="0.55" />
+            </label>
+            <div class="df-metrics">
+              <div><span>Pipeline</span><b>ResNeXt-50 + LSTM</b></div>
+              <div><span>Peak Precision</span><b>94%</b></div>
+              <div><span>Datasets</span><b>3 Benchmarks (10K+)</b></div>
+              <div><span>FP Reduction</span><b>-12%</b></div>
+            </div>
+            <button type="button" class="btn line sm" id="df-auto">Let the algorithm choose threshold</button>
+            <p class="tiny-note">Simulated client-side visualization mirroring the Django + OpenCV inference pipeline.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="demo-disease" class="demo card glass" hidden>
+        <div class="demo-head">
+          <div>
+            <p class="tag">Interactive Lab · Simulated</p>
+            <h3>Disease Prediction Based on Symptoms</h3>
+          </div>
+          <button type="button" class="btn line sm demo-close" data-close="demo-disease">Close</button>
+        </div>
+
+        <div class="dz-layout">
+          <div class="dz-controls">
+            <p class="dz-label">Select symptoms (pick 2 or more):</p>
+            <div class="symptom-grid" id="symptom-grid">
+              <button type="button" class="chip sym" data-sym="fever">Fever</button>
+              <button type="button" class="chip sym" data-sym="cough">Cough</button>
+              <button type="button" class="chip sym" data-sym="fatigue">Fatigue</button>
+              <button type="button" class="chip sym" data-sym="headache">Headache</button>
+              <button type="button" class="chip sym" data-sym="chills">Chills</button>
+              <button type="button" class="chip sym" data-sym="nausea">Nausea</button>
+              <button type="button" class="chip sym" data-sym="rash">Skin Rash</button>
+              <button type="button" class="chip sym" data-sym="joint">Joint Pain</button>
+              <button type="button" class="chip sym" data-sym="breath">Shortness of Breath</button>
+              <button type="button" class="chip sym" data-sym="throat">Sore Throat</button>
+              <button type="button" class="chip sym" data-sym="bodyache">Body Ache</button>
+              <button type="button" class="chip sym" data-sym="runny">Runny Nose</button>
+            </div>
+
+            <p class="dz-label">Classifier model:</p>
+            <div class="algo-row">
+              <button type="button" class="chip algo on" data-algo="rf">Random Forest (92%)</button>
+              <button type="button" class="chip algo" data-algo="nb">Naïve Bayes</button>
+              <button type="button" class="chip algo" data-algo="dt">Decision Tree</button>
+            </div>
+
+            <div class="row">
+              <button type="button" class="btn solid sm" id="dz-predict">Predict disease</button>
+              <button type="button" class="btn line sm" id="dz-clear">Clear</button>
+            </div>
+          </div>
+
+          <div class="dz-output">
+            <p class="dz-label">Predicted probabilities</p>
+            <div id="dz-results" class="dz-results">
+              <p class="empty-msg">Pick symptoms and click <strong>Predict disease</strong> to run the simulated classifier.</p>
+            </div>
+            <div class="df-metrics compact">
+              <div><span>Dataset</span><b>50,000+ entries</b></div>
+              <div><span>F1 Gain</span><b>+15%</b></div>
+              <div><span>Bias Errors</span><b>-20%</b></div>
+            </div>
+            <p class="tiny-note">Simulated portfolio demo only — not medical advice or a diagnostic tool.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03 / CAPABILITIES ==================== -->
+    <section id="skills" class="pad alt-b">
+      <header class="head" data-build="Heading">
+        <div>
+          <p class="tag">03 / Capabilities</p>
+          <h2 class="huge">THE <em>TOOLKIT.</em></h2>
+        </div>
+        <p class="sub">
+          Everything from neural architectures and data preprocessing to API design, modern frontends, and core CS fundamentals.
+        </p>
+      </header>
+
+      <div class="cap-grid">
+        <article class="card glass" data-build="Card">
+          <i>/01</i>
+          <h3>Deep Learning &amp; CV</h3>
+          <p>Spatial-temporal video modeling, frame extraction, preprocessing, and neural network evaluation.</p>
+          <div class="tags"><span>TensorFlow</span><span>ResNeXt</span><span>LSTM</span><span>OpenCV</span><span>Computer Vision</span></div>
+        </article>
+
+        <article class="card glass" data-build="Card">
+          <i>/02</i>
+          <h3>Machine Learning &amp; Data</h3>
+          <p>End-to-end training, feature engineering, bias reduction, and NLP pipelines on real datasets.</p>
+          <div class="tags"><span>scikit-learn</span><span>Pandas</span><span>NumPy</span><span>NLP</span><span>Random Forest</span></div>
+        </article>
+
+        <article class="card glass" data-build="Card">
+          <i>/03</i>
+          <h3>Programming Languages</h3>
+          <p>Strong algorithmic problem-solving and type-safe application code across backend and frontend.</p>
+          <div class="tags"><span>Python</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span></div>
+        </article>
+
+        <article class="card glass" data-build="Card">
+          <i>/04</i>
+          <h3>Backend &amp; APIs</h3>
+          <p>Serving ML inference models behind clean REST APIs and scalable server-side backends.</p>
+          <div class="tags"><span>Django</span><span>FastAPI</span><span>Node.js</span><span>Express.js</span></div>
+        </article>
+
+        <article class="card glass" data-build="Card">
+          <i>/05</i>
+          <h3>Frontend &amp; Web UI</h3>
+          <p>Responsive, accessible interfaces and interactive real-time demos built with modern frameworks.</p>
+          <div class="tags"><span>React.js</span><span>Next.js</span><span>HTML5</span><span>CSS3</span></div>
+        </article>
+
+        <article class="card glass" data-build="Card">
+          <i>/06</i>
+          <h3>Databases, Tools &amp; CS</h3>
+          <p>Relational and document storage paired with Git workflows and solid core computer science.</p>
+          <div class="tags"><span>MySQL</span><span>MongoDB</span><span>Git</span><span>Postman</span><span>DSA</span><span>DBMS</span><span>OOP</span><span>OS</span><span>CN</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 04 / TRACK RECORD ==================== -->
+    <section id="record" class="pad two alt-a">
+      <div class="record-left" data-build="Stats">
+        <p class="tag">04 / Track record</p>
+        <h2 class="huge compact">REAL DATA.<br /><em>HONEST</em> RESULTS.</h2>
+        <div class="score">
+          <b class="mega" data-count="94" data-suffix="%">94%</b>
+          <p>Precision on 10,000+ videos in a 48-hour hackathon sprint — ranking <strong>Top 10 out of 500+ teams</strong> at Vultr Cloud Hackathon.</p>
+        </div>
+      </div>
+
+      <ol class="record-list" data-build="Timeline">
+        <li>
+          <div>
+            <h3>Vultr Cloud Hackathon — Finalist</h3>
+            <p>DeepFake Detection · 48-hour cloud deployment sprint · Top 10 / 500+ teams</p>
+          </div>
+          <b>Top 10</b>
+        </li>
+        <li>
+          <div>
+            <h3>Noida Institute of Engineering &amp; Technology</h3>
+            <p>B.Tech in Computer Science (AI &amp; ML) · CGPA: 8.10 / 10.0</p>
+          </div>
+          <b>2026</b>
+        </li>
+        <li>
+          <div>
+            <h3>Python for Data Science, AI &amp; Development</h3>
+            <p>Pandas, NumPy, and API integrations · 97% grade</p>
+          </div>
+          <b>97%</b>
+        </li>
+        <li>
+          <div>
+            <h3>Introduction to Artificial Intelligence (AI)</h3>
+            <p>Machine learning, search algorithms, and AI applications · 95% score</p>
+          </div>
+          <b>95%</b>
+        </li>
+        <li>
+          <div>
+            <h3>Basanti Public School — Intermediate (12th)</h3>
+            <p>Higher Secondary · 71.2%</p>
+          </div>
+          <b>2021</b>
+        </li>
+        <li>
+          <div>
+            <h3>Basanti Public School — Matriculation (10th)</h3>
+            <p>Secondary School · 77.17%</p>
+          </div>
+          <b>2019</b>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ==================== CERTIFICATES ==================== -->
+    <section id="certificates" class="pad alt-b">
+      <header class="head" data-build="Heading">
+        <div>
+          <p class="tag">Verified credentials</p>
+          <h2 class="huge compact">MY <em>CERTIFICATES.</em></h2>
+        </div>
+        <p class="sub">
+          Click any card to preview full-screen. Drop matching images into <code>assets/</code> to show your original scans automatically.
+        </p>
+      </header>
+
+      <div class="certs">
+        <article class="card glass cert" data-cert="vultr" data-title="Vultr Cloud Hackathon Finalist" data-sub="Top 10 out of 500+ teams · DeepFake Detection · 48 Hours" data-img="assets/cert-vultr.jpg">
+          <button type="button" class="see" aria-label="Preview Vultr Cloud Hackathon Finalist certificate">
+            <img src="assets/cert-vultr.jpg" alt="Vultr Cloud Hackathon Finalist certificate" loading="lazy" />
+            <div class="cert-art">
+              <span>VULTR CLOUD</span>
+              <b>TOP 10</b>
+              <small>OF 500+ TEAMS</small>
+            </div>
+          </button>
+          <i>Vultr Cloud Hackathon</i>
+          <h3>National Hackathon Finalist</h3>
+          <p>DeepFake Detection · 94% precision · 48 hrs</p>
+        </article>
+
+        <article class="card glass cert" data-cert="python" data-title="Python for Data Science, AI & Development" data-sub="Completed with 97% grade · Pandas, NumPy & API integrations" data-img="assets/cert-python.jpg">
+          <button type="button" class="see" aria-label="Preview Python for Data Science, AI & Development certificate">
+            <img src="assets/cert-python.jpg" alt="Python for Data Science, AI & Development certificate" loading="lazy" />
+            <div class="cert-art">
+              <span>DATA SCIENCE &amp; AI</span>
+              <b>97%</b>
+              <small>FINAL GRADE</small>
+            </div>
+          </button>
+          <i>Certification</i>
+          <h3>Python for Data Science, AI &amp; Dev</h3>
+          <p>Pandas, NumPy &amp; API integrations · 97%</p>
+        </article>
+
+        <article class="card glass cert" data-cert="ai" data-title="Introduction to Artificial Intelligence (AI)" data-sub="Completed with 95% score · ML, search algorithms & AI applications" data-img="assets/cert-ai.jpg">
+          <button type="button" class="see" aria-label="Preview Introduction to Artificial Intelligence certificate">
+            <img src="assets/cert-ai.jpg" alt="Introduction to Artificial Intelligence certificate" loading="lazy" />
+            <div class="cert-art">
+              <span>ARTIFICIAL INTELLIGENCE</span>
+              <b>95%</b>
+              <small>SCORE ACHIEVED</small>
+            </div>
+          </button>
+          <i>Certification</i>
+          <h3>Introduction to Artificial Intelligence</h3>
+          <p>ML, search algorithms &amp; AI apps · 95%</p>
+        </article>
+      </div>
+
+      <p class="cert-link">
+        <a class="btn line sm" href="https://www.linkedin.com/in/harshit-kumar-singh-967857271" target="_blank" rel="noreferrer">View on LinkedIn ↗</a>
+      </p>
+    </section>
+
+    <!-- ==================== PHILOSOPHY BANNER ==================== -->
+    <section class="pad two note-row alt-a">
+      <div>
+        <h2 class="huge compact">BUILD MODELS.<br /><em>SHIP</em> PRODUCTS.</h2>
+        <p class="sub wide-sub">
+          A great notebook score means little until it runs reliably behind a real API and feels effortless in a user's hands. I care about both the math underneath and the product on top.
+        </p>
+      </div>
+      <blockquote class="quote">
+        “Train on real data. Test for the edge cases. Ship so people can actually use it.”
+      </blockquote>
+    </section>
+
+    <!-- ==================== 05 / JOURNEY ==================== -->
+    <section id="journey" class="pad alt-b">
+      <header class="head" data-build="Heading">
+        <div>
+          <p class="tag">05 / Journey</p>
+          <h2 class="huge">MY <em>JOURNEY.</em></h2>
+        </div>
+        <p class="sub">Four years of turning curiosity in AI and software into deployed, tested work.</p>
+      </header>
+
+      <div class="road">
+        <canvas id="path" aria-hidden="true"></canvas>
+        <ul>
+          <li class="m1" data-build="Milestone">
+            <span class="node"><i></i></span>
+            <div class="card glass">
+              <b>2022</b>
+              <h3>Started B.Tech AI &amp; ML</h3>
+              <p>Joined NIET Greater Noida and built strong fundamentals in Java, Python, DSA, OOP, and core CS.</p>
+            </div>
+          </li>
+          <li class="m2" data-build="Milestone">
+            <span class="node"><i></i></span>
+            <div class="card glass">
+              <b>2024</b>
+              <h3>Predictive ML &amp; Full-Stack</h3>
+              <p>Built Disease Prediction (92% accuracy on 50K+ records) and expanded into React, Next.js, Node &amp; Django.</p>
+            </div>
+          </li>
+          <li class="m3" data-build="Milestone">
+            <span class="node"><i></i></span>
+            <div class="card glass">
+              <b>2025</b>
+              <h3>Hackathon Breakthrough</h3>
+              <p>Engineered ResNeXt + LSTM DeepFake Detection (94% precision) and ranked Top 10 / 500+ at Vultr Cloud Hackathon.</p>
+            </div>
+          </li>
+          <li class="m4" data-build="Milestone">
+            <span class="node"><i></i></span>
+            <div class="card glass">
+              <b>2026</b>
+              <h3>Ready to Ship at Scale</h3>
+              <p>Graduating with an 8.10 CGPA and focused on AI/ML Engineer and Software Developer opportunities.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== SOCIAL SHOWCASE ==================== -->
+    <section id="connect" class="pad connect-sec alt-a">
+      <h2 class="huge compact center">FIND ME <em>HERE.</em></h2>
+      <ul class="orbs">
+        <li>
+          <a href="https://www.linkedin.com/in/harshit-kumar-singh-967857271" target="_blank" rel="noreferrer" class="orb li" aria-label="LinkedIn">
+            <span>in</span>
+          </a>
+          <h3>LinkedIn</h3>
+          <p>harshit-kumar-singh</p>
+        </li>
+        <li>
+          <a href="https://github.com/Harshit4813" target="_blank" rel="noreferrer" class="orb gh" aria-label="GitHub">
+            <span>&lt;/&gt;</span>
+          </a>
+          <h3>GitHub</h3>
+          <p>@Harshit4813</p>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/Harshitsingh4813/" target="_blank" rel="noreferrer" class="orb ig" aria-label="Instagram">
+            <span>IG</span>
+          </a>
+          <h3>Instagram</h3>
+          <p>@Harshitsingh4813</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Repeating marquee divider -->
+    <div class="marquee strip" aria-hidden="true">
+      <div class="track">
+        <span>DEEP LEARNING</span><i>✦</i>
+        <span>COMPUTER VISION</span><i>✦</i>
+        <span>FULL-STACK WEB</span><i>✦</i>
+        <span>PYTHON</span><i>✦</i>
+        <span>JAVA</span><i>✦</i>
+        <span>TENSORFLOW</span><i>✦</i>
+        <span>DJANGO</span><i>✦</i>
+        <span>FASTAPI</span><i>✦</i>
+        <span>REACT.JS</span><i>✦</i>
+        <span>NEXT.JS</span><i>✦</i>
+        <span>DEEP LEARNING</span><i>✦</i>
+        <span>COMPUTER VISION</span><i>✦</i>
+        <span>FULL-STACK WEB</span><i>✦</i>
+        <span>PYTHON</span><i>✦</i>
+        <span>JAVA</span><i>✦</i>
+        <span>TENSORFLOW</span><i>✦</i>
+        <span>DJANGO</span><i>✦</i>
+        <span>FASTAPI</span><i>✦</i>
+        <span>REACT.JS</span><i>✦</i>
+        <span>NEXT.JS</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ==================== 06 / CONTACT ==================== -->
+    <section id="contact" class="pad two contact-sec alt-b">
+      <div class="contact-left">
+        <p class="tag">06 / Contact</p>
+        <h2 class="huge compact">LET'S BUILD SOMETHING <em>SMART.</em></h2>
+        <p class="sub wide-sub">
+          Open to AI/ML Engineer, Software Developer, and Full-Stack opportunities. Based in Greater Noida, UP, India.
+        </p>
+
+        <a id="gmail" class="card glass gmail-card" href="https://mail.google.com/mail/?view=cm&fs=1&to=harshitsingh182001@gmail.com" target="_blank" rel="noreferrer">
+          <span class="gm-icon" aria-hidden="true">M</span>
+          <div>
+            <strong>Send an email</strong>
+            <span>harshitsingh182001@gmail.com</span>
+          </div>
+          <i aria-hidden="true">↗</i>
+        </a>
+
+        <div class="row contact-actions">
+          <button type="button" class="btn line" id="copy-email">Copy my email</button>
+          <a
+            id="cv"
+            class="btn solid"
+            href="https://docs.google.com/document/d/1bgGpuJWkSljy1MfYnaBhO_Uvp7agNIdd/edit?usp=drivesdk&ouid=115065423886979683325&rtpof=true&sd=true"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Download Resume ↗
+          </a>
+        </div>
+
+        <div class="rounds" aria-label="Social links">
+          <a class="round li" href="https://www.linkedin.com/in/harshit-kumar-singh-967857271" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+          <a class="round gh" href="https://github.com/Harshit4813" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+          <a class="round ig" href="https://www.instagram.com/Harshitsingh4813/" target="_blank" rel="noreferrer" aria-label="Instagram">IG</a>
+          <a class="round x" href="https://twitter.com/@HarshitSin79325" target="_blank" rel="noreferrer" aria-label="X Twitter">X</a>
+          <a class="round ph" href="tel:+917307957520" aria-label="Call +91-7307957520">☎</a>
+        </div>
+
+        <form id="hi" class="card glass hi-form" data-build="Form">
+          <h3>Visiting? Tell me who you are</h3>
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="text" name="org" placeholder="Company or college" />
+          <textarea name="message" rows="3" placeholder="Message (optional)"></textarea>
+          <div class="row">
+            <button type="submit" class="btn solid sm">Say hi via email</button>
+            <a class="btn line sm" href="https://forms.gle/TyFX9UeM3QmWMdkD8" target="_blank" rel="noreferrer">Open Google Form ↗</a>
+          </div>
+          <p class="tiny-note" id="hi-status"></p>
+        </form>
+      </div>
+
+      <div class="team-wrap">
+        <div class="team card glass">
+          <canvas id="team" width="460" height="460" aria-label="Orbiting team cursors animation"></canvas>
+          <p>The whole team is already here</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <svg class="wordmark" viewBox="0 0 1200 130" role="img" aria-label="Harshit Kumar Singh">
+      <text x="600" y="98" text-anchor="middle" class="base">HARSHIT KUMAR SINGH</text>
+      <text x="600" y="98" text-anchor="middle" class="run">HARSHIT KUMAR SINGH</text>
+      <text x="600" y="98" text-anchor="middle" class="run two">HARSHIT KUMAR SINGH</text>
+    </svg>
+    <div class="meta">
+      <span>© 2026 Harshit Kumar Singh</span>
+      <span id="clock">Greater Noida, --:--:-- IST</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Certificate preview modal -->
+  <dialog id="paper" class="paper">
+    <div class="paper-inner">
+      <div class="paper-media" id="paper-media"></div>
+      <div class="paper-info">
+        <h3 id="paper-title">Certificate</h3>
+        <p id="paper-sub"></p>
+        <p class="tiny-note">Drop the original image into <code>assets/</code> with the matching filename to display it here automatically.</p>
+        <button type="button" class="btn solid sm" id="paper-close">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js?v=13" defer></script>
+</body>
+</html>
